@@ -1,0 +1,2 @@
+{ "required": true, "package": "dev.shavne.client.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["DropMixin", "ZoomMixin", "MouseMixin"], "injectors": { "defaultRequire": 1 } }
